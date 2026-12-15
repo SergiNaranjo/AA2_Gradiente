@@ -534,7 +534,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1025806470}
-  - component: {fileID: 1025806469}
+  - component: {fileID: 1025806471}
   m_Layer: 0
   m_Name: SpiderMan
   m_TagString: Untagged
@@ -542,18 +542,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1025806469
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1025806468}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 302f72f50cc472848bd1578c8e938909, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MathematicsTest
 --- !u!4 &1025806470
 Transform:
   m_ObjectHideFlags: 0
@@ -570,6 +558,29 @@ Transform:
   - {fileID: 1171698071}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1025806471
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1025806468}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 827f8b9f08deeb640b7c43dc9733791f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpiderManVisualController
+  visual: {fileID: 1171698071}
+  waypointTransforms:
+  - {fileID: 375380361}
+  - {fileID: 78992835}
+  - {fileID: 191786123}
+  - {fileID: 1477340109}
+  movementSpeed: 2
+  rotationSpeed: 2
+  jumpHeight: 2
+  jumpDuration: 1
+  jumpInterval: 2
 --- !u!1 &1171698070
 GameObject:
   m_ObjectHideFlags: 0
