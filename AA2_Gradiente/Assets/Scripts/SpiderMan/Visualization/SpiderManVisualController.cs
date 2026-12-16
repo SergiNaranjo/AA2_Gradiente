@@ -17,6 +17,14 @@ public class SpiderManVisualController : MonoBehaviour
 
     private SpiderManMovementController movementController;
 
+    public MyVector3 Position => movementController.Position;
+
+    public MyQuaternion Orientation => movementController.Orientation;
+
+    public bool IsJumping => movementController.IsJumping;
+
+    public bool IsMoving => movementController.IsMoving;
+
     private void Start()
     {
         if (visual == null)
