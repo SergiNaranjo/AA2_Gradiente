@@ -1163,7 +1163,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 127767711205760692, guid: 3849168dc041c8d4980bf3c2d9ae3641, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -4.7018366
+      value: -1.81
       objectReference: {fileID: 0}
     - target: {fileID: 127767711205760692, guid: 3849168dc041c8d4980bf3c2d9ae3641, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1535,7 +1535,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 2145232057}
+    m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 900d434b36a319547b60696dac015e9f, type: 3}
       propertyPath: m_LocalScale.x
@@ -1551,7 +1551,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 900d434b36a319547b60696dac015e9f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.9791799
+      value: 0.8191798
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 900d434b36a319547b60696dac015e9f, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1559,7 +1559,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 900d434b36a319547b60696dac015e9f, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.31353
+      value: 7.02353
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 900d434b36a319547b60696dac015e9f, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2749,7 +2749,6 @@ Transform:
   - {fileID: 78992835}
   - {fileID: 191786123}
   - {fileID: 1477340109}
-  - {fileID: 737535194}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &127767710923727219 stripped
@@ -2851,6 +2850,7 @@ SceneRoots:
   - {fileID: 330585546}
   - {fileID: 410087041}
   - {fileID: 832575519}
+  - {fileID: 966541533}
   - {fileID: 2145232057}
   - {fileID: 795918279}
   - {fileID: 1966261871}
