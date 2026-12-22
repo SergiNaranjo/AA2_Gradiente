@@ -1163,7 +1163,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 127767711205760692, guid: 3849168dc041c8d4980bf3c2d9ae3641, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.81
+      value: -19.3
       objectReference: {fileID: 0}
     - target: {fileID: 127767711205760692, guid: 3849168dc041c8d4980bf3c2d9ae3641, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2840,7 +2840,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dcef22af5dc00112cabd2bda20cc482e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PursueSpider
-  spiderMan: {fileID: 0}
+  spiderMan: {fileID: 737535194}
   speed: 4
   rotationSpeed: 6
 --- !u!1660057539 &9223372036854775807
